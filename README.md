@@ -1,15 +1,14 @@
-## Full-stack Developer / DevOps Engineer
+## Data Analyst
 
 Technical Stack:
 
-
-➤ Back-end: 🐍Python, ⚡FastAPI, REST APIs, Alembic, aiogram 
-
-
-➤ Front-end: ⚛️React, 🟨JavaScript, 🟨HTML/CSS; learning TypeScript
+➤ Data & Analysis: 🐍Python (pandas), Power BI Desktop, SQL
 
 
-➤ Infrastructure & Security: 🐋Docker, Linux, AWS, Grafana, networking fundamentals (TCP/IP, OSI model), Render, Neon
+➤ Development: 🐍Python, ⚡FastAPI, REST APIs, Alembic, aiogram,  🟨JavaScript, 🟨HTML/CSS
+
+
+➤ Infrastructure & Security: 🐋Docker, Linux, AWS, networking fundamentals (TCP/IP, OSI model)
 
 
 ➤	AI tools: Claude Code (AI coding agent) 
@@ -18,12 +17,6 @@ Technical Stack:
 ➤	Tools & IDE: GitHub, Gitlab, Microsoft Office, VS Code
  
 ---
-
-🛠 My current projects: 
-
-• Apex Prep (FastAPI · PostgreSQL · React · AWS): SAT preparation platform I built for my own exam prep, with mock exams, weakness trainers and mistake analysis. I tried to implement as most of features as are in the same learning apps. 
-
-Live: https://apexprep.duckdns.org (if AWS EC2 is working)
 
 🌍 English (B2) · Latvian (B1) · Russian (native)
 
