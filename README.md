@@ -1,24 +1,24 @@
-## Data Analyst
+## Junior Data Analyst / Junior Software Engineer
 
 Technical Stack:
 
-➤ Data & Analysis: 🐍Python (pandas), Power BI Desktop, SQL
+➤ **Data & Analysis:** 🐍Python (pandas)
 
+➤ **Dashboards:** Power BI Desktop📊
 
-➤ Development: 🐍Python, ⚡FastAPI, REST APIs, Alembic, aiogram,  🟨JavaScript, 🟨HTML/CSS
+➤	**Tools & IDE:** Excel, Word, GitHub, Gitlab, VS Code
 
-
-➤ Infrastructure & Security: 🐋Docker, Linux, AWS, networking fundamentals (TCP/IP, OSI model)
-
-
-➤	AI tools: Claude Code (AI coding agent) 
-
-
-➤	Tools & IDE: GitHub, Gitlab, Microsoft Office, VS Code
- 
 ---
 
+
+➤ **Development:** ⚡FastAPI, REST APIs, Alembic, aiogram,  🟨JavaScript, 🟨HTML/CSS
+
+➤ **Infrastructure & Security:** 🐋Docker, Linux, AWS, networking fundamentals (TCP/IP, OSI model)
+
+➤	**AI tools:** Claude Code (AI coding agent) 
+
 🌍 English (B2) · Latvian (B1) · Russian (native)
+
 
 
 <!--
