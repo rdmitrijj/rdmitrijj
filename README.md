@@ -4,7 +4,7 @@ Technical Stack:
 
 ➤ **Data & Analysis:** 🐍Python (pandas)
 
-➤ **Dashboards:** Power BI Desktop📊
+➤ **Dashboards:** Google Looker Studio📊
 
 ➤	**Tools & IDE:** Excel, Word, GitHub, Gitlab, VS Code
 
