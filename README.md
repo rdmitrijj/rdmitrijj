@@ -1,4 +1,4 @@
-## Junior Data Analyst / Junior Software Engineer
+## Data Analyst / Software Engineer
 
 Technical Stack:
 
