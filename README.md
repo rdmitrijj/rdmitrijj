@@ -2,7 +2,7 @@
 
 Technical Stack:
 
-➤ **Data & Analysis:** 🐍Python (pandas)
+➤ **Data & Analysis:** 🐍Python (pandas, matplotlib)
 
 ➤ **Dashboards:** Google Looker Studio📊
 
