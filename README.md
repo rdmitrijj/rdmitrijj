@@ -1,4 +1,4 @@
-## Data Analyst / Software Engineer
+## Data Analyst / Automation Specialist
 
 Technical Stack:
 
