@@ -9,7 +9,7 @@
 
 ## Software Development
 
-➤ **Development:** ⚡FastAPI, REST APIs, Alembic, aiogram, 🟨JavaScript, 🟨HTML/CSS
+➤ **Development:** ⚡FastAPI, REST APIs, 🟨JavaScript, 🟨HTML/CSS
 
 ➤ **Infrastructure:** 🐋Docker, Linux, AWS(EC2)
 
