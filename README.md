@@ -1,21 +1,21 @@
 ## Data Analyst / Automation Specialist
 
-Technical Stack:
+➤ **Data & Reporting:** Python (pandas, openpyxl, matplotlib), SQL (PostgreSQL, DuckDB), Excel, Google Sheets
 
-➤ **Data & Analysis:** 🐍Python (pandas, matplotlib)
+➤ **Dashboards & Automation:** Looker Studio, GitHub Actions, cron, Google Sheets API
 
-➤ **Dashboards:** Google Looker Studio📊
-
-➤	**Tools & IDE:** Excel📑, Word📑, GitHub, Gitlab, VS Code
-
----
+➤ **Tools:** Git/GitHub, GitLab, VS Code
 
 
-➤ **Development:** ⚡FastAPI, REST APIs, Alembic, aiogram,  🟨JavaScript, 🟨HTML/CSS
+## Software Development
+
+➤ **Development:** ⚡FastAPI, REST APIs, Alembic, aiogram, 🟨JavaScript, 🟨HTML/CSS
 
 ➤ **Infrastructure:** 🐋Docker, Linux, AWS(EC2)
 
 ➤	**AI tools:** Claude Code (AI coding agent) 
+
+---
 
 🌍 English (B2) · Latvian (B1) · Russian (native)
 
